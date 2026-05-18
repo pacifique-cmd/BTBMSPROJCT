@@ -1,0 +1,5 @@
+node_modules/
+frontend-project/node_modules/
+backend-project/node_modules/
+
+.env
